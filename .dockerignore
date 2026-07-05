@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Git
+.git/
+.gitignore
+
+# Documentation (tidak diperlukan di runtime)
+*.md
+LICENSE
+
+# File audio sementara
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.webm
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

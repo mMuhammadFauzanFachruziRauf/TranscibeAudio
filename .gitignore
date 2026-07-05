@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.streamlit/secrets.toml
+
+# Temporary audio files
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.webm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
