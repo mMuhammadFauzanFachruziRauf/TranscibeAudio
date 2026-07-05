@@ -24,7 +24,7 @@ A robust web application built with Python and Streamlit to automatically transc
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-github-username/TranscribeAudio.git
+   git clone https://github.com/mMuhammadFauzanFachruziRauf/TranscribeAudio.git
    cd TranscribeAudio
    ```
 
